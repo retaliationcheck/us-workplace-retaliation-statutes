@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset in your research, compliance analysis, or legal NLP benchmark, please cite it as below."
+type: dataset
+title: "U.S. Workplace Retaliation, Final Paycheck, and HR Compliance Open Dataset (2026-2027 Edition)"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: CC-BY-4.0
+url: "https://retaliationcheck.com"
+repository-code: "https://github.com/retaliationcheck/us-workplace-retaliation-statutes"
+authors:
+  - name: "RetaliationCheck Research Team"
+    affiliation: "DragonVerse Media Inc."
+    website: "https://retaliationcheck.com"
+keywords:
+  - employment law
+  - workplace retaliation
+  - EEOC
+  - FMLA
+  - ADA
+  - FLSA
+  - final paycheck laws
+  - PTO payout
+  - HR compliance
+  - legal NLP benchmark
+abstract: >
+  A structured, open-access dataset covering U.S. 50-state and D.C. final paycheck and PTO payout laws,
+  federal workplace retaliation statutes and statutory damages caps, landmark federal verdicts,
+  and a 146-item HR wording risk-classification and compliant-rewrite NLP benchmark.
