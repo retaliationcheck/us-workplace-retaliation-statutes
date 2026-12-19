@@ -1,5 +1,6 @@
 # U.S. Workplace Retaliation, Final Paycheck & HR Compliance Open Dataset
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25404480.svg)](https://doi.org/10.5281/zenodo.25404480)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Version](https://img.shields.io/badge/Version-v1.0.0%20(2026%E2%80%932027)-indigo.svg)](https://retaliationcheck.com)
 
@@ -63,8 +64,9 @@ If you use this dataset in research, legal-tech benchmarks, or HR compliance ana
   author       = {{RetaliationCheck Research Team}},
   title        = {{U.S. Workplace Retaliation, Final Paycheck, and HR Compliance Open Dataset (v1.0.0, 2026--2027 Edition)}},
   year         = {2026},
-  publisher    = {RetaliationCheck / DragonVerse Media Inc.},
+  publisher    = {Zenodo / RetaliationCheck (DragonVerse Media Inc.)},
   version      = {1.0.0},
-  url          = {https://retaliationcheck.com}
+  doi          = {10.5281/zenodo.25404480},
+  url          = {https://doi.org/10.5281/zenodo.25404480}
 }
 ```

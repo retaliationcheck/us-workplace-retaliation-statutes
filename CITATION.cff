@@ -3,6 +3,7 @@ message: "If you use this dataset in your research, compliance analysis, or lega
 type: dataset
 title: "U.S. Workplace Retaliation, Final Paycheck, and HR Compliance Open Dataset (2026-2027 Edition)"
 version: "1.0.0"
+doi: "10.5281/zenodo.25404480"
 date-released: "2026-12-19"
 license: CC-BY-4.0
 url: "https://retaliationcheck.com"
