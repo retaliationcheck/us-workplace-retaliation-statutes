@@ -1,6 +1,10 @@
 # U.S. Workplace Retaliation, Final Paycheck & HR Compliance Open Dataset
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25404480.svg)](https://doi.org/10.5281/zenodo.25404480)
+[![Zenodo DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25404480.svg)](https://doi.org/10.5281/zenodo.25404480)
+[![Kaggle DOI](https://img.shields.io/badge/Kaggle_DOI-10.34740%2Fkaggle%2Fdsv%2F24525701-20BEFF.svg)](https://doi.org/10.34740/kaggle/dsv/24525701)
+[![Hugging Face DOI](https://img.shields.io/badge/HF_DOI-10.57967%2Fhf%2F12573-FFD21E.svg)](https://doi.org/10.57967/hf/12573)
+[![Figshare DOI](https://img.shields.io/badge/Figshare_DOI-10.6084%2Fm9.figshare.35438821-E62E6B.svg)](https://doi.org/10.6084/m9.figshare.35438821)
+[![Internet Archive](https://img.shields.io/badge/Internet_Archive-Preserved-333333.svg)](https://archive.org/details/us-workplace-retaliation-statutes)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Version](https://img.shields.io/badge/Version-v1.0.0%20(2026%E2%80%932027)-indigo.svg)](https://retaliationcheck.com)
 
